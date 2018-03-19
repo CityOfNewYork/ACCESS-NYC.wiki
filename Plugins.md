@@ -15,5 +15,5 @@ composer update wpackagist-plugin/acf-to-rest-api:3.1.0
 
 Updating plugins individually is recommended when testing for compatibility. However, to update all of the packages, run `composer update`.
 
-## Managing Plugins Via WordPress Admin
+## Managing Plugins via the WordPress Admin
 Currently, not all plugins can be managed by Composer. This is usually due to the fact that a plugin may require a license or it isn't available on GitHub. These plugins must be updated by either downloading from the [WordPress Plugins Page](https://wordpress.org/plugins/) and adding directly to the `wp-content/plugins` directory or logging into the `WordPress Admin` and updating via the `/wp-admin/plugins` page.
