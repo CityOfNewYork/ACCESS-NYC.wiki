@@ -1,4 +1,4 @@
-There are a few ways of managing plugins. When they are added or updated they should always be committed to the repository.
+There are a few ways of managing plugins. When they are added or updated they should always be committed to the repository so ACCESS NYC can be deployed as a complete package.
 
 ## Managing Plugins via Composer
 Some plugins used by ACCESS NYC can be managed via [Composer](https://getcomposer.org). You must have Composer installed in order to update or add plugins this way. You can install Composer with Homebrew (`brew install composer`). 
