@@ -1,4 +1,4 @@
-# (Home)[home]
+# [Home)](./)
 # Updates
  1. WordPress Core
  2. Plugins
